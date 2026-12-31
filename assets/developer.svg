@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510" fill="none">
+<title>Developer workspace</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2=".8" y2="1">
+  <stop stop-color="#eaf1ff"/><stop offset="1" stop-color="#d5deff"/>
+ </linearGradient>
+ <linearGradient id="lid" x1=".1" x2=".93" y1=".9" y2="0">
+  <stop stop-color="#142677"/><stop offset=".5" stop-color="#364ada"/><stop offset="1" stop-color="#798bff"/>
+ </linearGradient>
+ <linearGradient id="body" x1=".18" x2=".77" y1=".98" y2="0">
+  <stop stop-color="#8096fc"/><stop offset=".6" stop-color="#c3ceff"/><stop offset="1" stop-color="#e1e9ff"/>
+ </linearGradient>
+ <linearGradient id="blue" x1="0" x2=".9" y1="0" y2="1">
+  <stop stop-color="#526eff"/><stop offset="1" stop-color="#243bc9"/>
+ </linearGradient>
+ <linearGradient id="tangerine" x1="0" x2=".8" y1="0" y2="1">
+  <stop stop-color="#ff955e"/><stop offset="1" stop-color="#f25528"/>
+ </linearGradient>
+ <filter id="blur" x="-40%" y="-50%" width="180%" height="220%">
+  <feGaussianBlur stdDeviation="12"/>
+ </filter>
+ <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+  <circle cx="3" cy="3" r="1.25" fill="#95a7ef"/>
+ </pattern>
+ <g id="keys"><g transform="translate(0 0)"><rect x="0" width="17" height="12" rx="2.2"/><rect x="20" width="17" height="12" rx="2.2"/><rect x="40" width="17" height="12" rx="2.2"/><rect x="60" width="17" height="12" rx="2.2"/><rect x="80" width="17" height="12" rx="2.2"/><rect x="100" width="17" height="12" rx="2.2"/><rect x="120" width="17" height="12" rx="2.2"/><rect x="140" width="17" height="12" rx="2.2"/><rect x="160" width="17" height="12" rx="2.2"/><rect x="180" width="17" height="12" rx="2.2"/><rect x="200" width="17" height="12" rx="2.2"/><rect x="220" width="17" height="12" rx="2.2"/><rect x="240" width="17" height="12" rx="2.2"/><rect x="260" width="17" height="12" rx="2.2"/></g>
+<g transform="translate(0 15)"><rect x="0" width="27" height="12" rx="2.2"/><rect x="30" width="17" height="12" rx="2.2"/><rect x="50" width="17" height="12" rx="2.2"/><rect x="70" width="17" height="12" rx="2.2"/><rect x="90" width="17" height="12" rx="2.2"/><rect x="110" width="17" height="12" rx="2.2"/><rect x="130" width="17" height="12" rx="2.2"/><rect x="150" width="17" height="12" rx="2.2"/><rect x="170" width="17" height="12" rx="2.2"/><rect x="190" width="17" height="12" rx="2.2"/><rect x="210" width="17" height="12" rx="2.2"/><rect x="230" width="17" height="12" rx="2.2"/><rect x="250" width="17" height="12" rx="2.2"/><rect x="270" width="7" height="12" rx="2.2"/></g>
+<g transform="translate(0 30)"><rect x="0" width="33" height="12" rx="2.2"/><rect x="36" width="17" height="12" rx="2.2"/><rect x="56" width="17" height="12" rx="2.2"/><rect x="76" width="17" height="12" rx="2.2"/><rect x="96" width="17" height="12" rx="2.2"/><rect x="116" width="17" height="12" rx="2.2"/><rect x="136" width="17" height="12" rx="2.2"/><rect x="156" width="17" height="12" rx="2.2"/><rect x="176" width="17" height="12" rx="2.2"/><rect x="196" width="17" height="12" rx="2.2"/><rect x="216" width="17" height="12" rx="2.2"/><rect x="236" width="17" height="12" rx="2.2"/><rect x="256" width="21" height="12" rx="2.2"/></g>
+<g transform="translate(0 45)"><rect x="0" width="40" height="12" rx="2.2"/><rect x="43" width="17" height="12" rx="2.2"/><rect x="63" width="17" height="12" rx="2.2"/><rect x="83" width="17" height="12" rx="2.2"/><rect x="103" width="17" height="12" rx="2.2"/><rect x="123" width="17" height="12" rx="2.2"/><rect x="143" width="17" height="12" rx="2.2"/><rect x="163" width="17" height="12" rx="2.2"/><rect x="183" width="17" height="12" rx="2.2"/><rect x="203" width="17" height="12" rx="2.2"/><rect x="223" width="17" height="12" rx="2.2"/><rect x="243" width="34" height="12" rx="2.2"/></g>
+<g transform="translate(0 60)"><rect x="0" width="22" height="12" rx="2.2"/><rect x="25" width="22" height="12" rx="2.2"/><rect x="50" width="22" height="12" rx="2.2"/><rect x="75" width="107" height="12" rx="2.2"/><rect x="185" width="22" height="12" rx="2.2"/><rect x="210" width="22" height="12" rx="2.2"/><rect x="235" width="22" height="12" rx="2.2"/><rect x="260" width="17" height="12" rx="2.2"/></g></g>
+ <path id="spark" d="M0 -13Q1 -1 12 0Q1 1 0 13Q-1 1 -12 0Q-1 -1 0 -13Z"/>
+</defs>
+<circle cx="326" cy="251" r="221" fill="url(#sky)"/>
+<path d="M64 146h93v80H64zM532 226h60v78h-60z" fill="url(#dots)"/>
+<g stroke="#8298f5" stroke-width="1.5" stroke-dasharray="4 5">
+ <path d="M80 258v35q0 14 14 14h47M464 101V59q0 -17 17 -17h50M522 267h26q22 0 22 22v80"/>
+</g>
+<g fill="#3d53dd">
+ <use href="#spark" transform="translate(102 100) scale(1.26)"/>
+ <use href="#spark" transform="translate(557 195) scale(.77)"/>
+ <use href="#spark" transform="translate(430 41) scale(.7)"/>
+ <circle cx="531" cy="42" r="4"/>
+ <circle cx="92" cy="306" r="4"/>
+ <circle cx="136" cy="119" r="3"/>
+</g>
+<g fill="#ff6336">
+ <use href="#spark" transform="translate(593 333)"/>
+ <use href="#spark" transform="translate(111 404) scale(.78)"/>
+ <circle cx="82" cy="130" r="4"/>
+ <circle cx="327" cy="39" r="3"/>
+</g>
+<path d="M56 389L203 303L566 368L403 467Z" fill="#233887" opacity=".21" filter="url(#blur)"/>
+<!-- Folded aluminum chassis -->
+<path d="M44 368L180 280L542 345L542 356Q542 362 536 365L414 445Q405 451 391 448L54 388Q44 386 44 377Z" fill="#2237a1"/>
+<path d="M44 370L404 432V449L56 388Q44 386 44 378Z" fill="#4a5ed4"/>
+<path d="M198 397L260 408L253 414L203 405Z" fill="#1a2e83"/>
+<path d="M457 405l18 -12m9 -6l16 -11" stroke="#101d55" stroke-width="5" stroke-linecap="round"/>
+<g transform="matrix(1 .18 -.82 .54 180 280)">
+ <rect width="362" height="168" rx="11" fill="url(#body)" stroke="#6c82ee" stroke-width="2.2"/>
+ <rect x="34" y="21" width="294" height="86" rx="7" fill="#6e83e3"/>
+ <use href="#keys" x="42" y="31" fill="#5364af"/>
+ <use href="#keys" x="42" y="27" fill="#1c2e66"/>
+ <rect x="42" y="27" width="17" height="12" rx="2" fill="#ff7343"/>
+ <path d="M47 30h7" stroke="#ffe1d7" stroke-width="2"/>
+ <rect x="121" y="114" width="115" height="45" rx="5" fill="#b6c5ff" stroke="#627be3" stroke-width="1.7"/>
+ <path d="M13 38h13M13 43h13M13 48h13M13 53h13M13 58h13M13 63h13M13 68h13M13 73h13M13 78h13M13 83h13M13 88h13M13 93h13M336 38h13M336 43h13M336 48h13M336 53h13M336 58h13M336 63h13M336 68h13M336 73h13M336 78h13M336 83h13M336 88h13M336 93h13" stroke="#8294dc" stroke-width="2"/>
+</g>
+<!-- Display and code editor -->
+<g transform="matrix(1 .18 .105 1 154 37)">
+ <rect x="5" y="-4" width="363" height="248" rx="15" fill="url(#lid)" stroke="#3148bb" stroke-width="2"/>
+ <rect width="363" height="246" rx="14" fill="#121f4c" stroke="#5a6bd4" stroke-width="2"/>
+ <circle cx="180" cy="7" r="2" fill="#667abc"/>
+ <rect x="12" y="14" width="339" height="219" rx="6" fill="#1c2c53"/>
+ <path d="M12 38V20Q12 14 18 14H345Q351 14 351 20V38Z" fill="#304479"/>
+ <circle cx="26" cy="26" r="3.8" fill="#ff7955"/><circle cx="39" cy="26" r="3.8" fill="#ffcf70"/><circle cx="52" cy="26" r="3.8" fill="#68e1bb"/>
+ <rect x="77" y="18" width="113" height="20" rx="3" fill="#1c2c53"/>
+ <path d="M12 38h30v185H12z" fill="#19264a"/>
+ <g stroke="#a2b0e3" stroke-linecap="round" stroke-width="1.8">
+  <path d="M21 53v13h10V55l-3 -2ZM25 50h9v11M29 90l5 5M22 85a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M23 109v11q8 0 8 -6"/>
+  <circle cx="23" cy="107" r="2"/><circle cx="23" cy="122" r="2"/><circle cx="31" cy="112" r="2"/>
+  <path d="M21 138h5v5h-5Zm8 0h5v5h-5Zm-8 8h5v5h-5Zm8 0h5v5h-5Z"/>
+ </g>
+ <path d="M79 85v80m18 -62v42" stroke="#526592" stroke-width="1"/>
+ <path d="M45 186h306v21H45z" fill="#283c69"/>
+ <path d="M12 222h339v6q0 5 -5 5H17q-5 0 -5 -5Z" fill="#415bf0"/>
+ <g font-family="Consolas, 'Liberation Mono', monospace">
+  <text x="85" y="32" fill="#ffcb70" font-size="11" font-weight="bold">JS</text>
+  <text x="105" y="32" fill="#d5e1ff" font-size="11">profile.js</text>
+  <text x="51" y="63" fill="#8ea2ce" font-size="12">1<tspan x="51" dy="20">2</tspan><tspan x="51" dy="20">3</tspan><tspan x="51" dy="20">4</tspan><tspan x="51" dy="20">5</tspan><tspan x="51" dy="20">6</tspan><tspan x="51" dy="20">7</tspan><tspan x="51" dy="20">8</tspan></text>
+  <g font-size="14.5" fill="#e5ebff" font-weight="bold">
+   <text x="73" y="63" fill="#afc0eb">// Hello, world!</text>
+   <text x="73" y="83"><tspan fill="#ff91ab">const</tspan> <tspan fill="#8cdaff">dev</tspan> = <tspan fill="#ffcd72">{</tspan></text>
+   <text x="91" y="103">name: <tspan fill="#72e5bc">'Kareem Hamada'</tspan>,</text>
+   <text x="91" y="123">stack: <tspan fill="#ffa0c8">[</tspan><tspan fill="#72e5bc">'Python'</tspan>, <tspan fill="#72e5bc">'C++'</tspan><tspan fill="#ffa0c8">]</tspan>,</text>
+   <text x="91" y="143">learning: <tspan fill="#ff9068">true</tspan></text>
+   <text x="73" y="163" fill="#ffcd72">}<tspan fill="#e5ebff">;</tspan></text>
+   <text x="73" y="201"><tspan fill="#8cdaff">console</tspan>.<tspan fill="#ffcd72">log</tspan>(dev.name);</text>
+  </g>
+ </g>
+ <path d="M270 190v13" stroke="#e5ebff" stroke-width="2"/>
+ <path d="M19 227h16m6 0h19m239 0h12m6 0h25" stroke="#a9c4ff" stroke-width="2"/>
+</g>
+<!-- Floating development tools -->
+<g transform="translate(462 101) skewY(-12)">
+ <rect x="-5" y="6" width="102" height="83" rx="15" fill="#2034a2"/>
+ <rect width="102" height="83" rx="15" fill="url(#blue)" stroke="#8198ff" stroke-width="1.5"/>
+ <path d="M31 27L16 41l15 14m40 -28l15 14l-15 14M58 19L44 64" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(65 184) skewY(12)">
+ <rect x="5" y="5" width="77" height="73" rx="16" fill="#bd411c"/>
+ <rect width="77" height="73" rx="16" fill="url(#tangerine)" stroke="#ffb880" stroke-width="1.5"/>
+ <g stroke="#fff" stroke-width="4.7">
+  <path d="M26 24v25m0 -5q0 -8 13 -8t13 -10"/>
+  <circle cx="26" cy="18" r="6"/><circle cx="26" cy="55" r="6"/><circle cx="52" cy="20" r="6"/>
+ </g>
+</g>
+<g transform="matrix(1 -.17 0 1 441 330)">
+ <rect x="-5" y="6" width="149" height="85" rx="13" fill="#718ae7"/>
+ <rect width="149" height="85" rx="13" fill="#fff" stroke="#9cb1fb" stroke-width="1.5"/>
+ <path d="M0 23V13Q0 0 13 0H136Q149 0 149 13V23Z" fill="#e1e9ff"/>
+ <circle cx="14" cy="12" r="3" fill="#ff7955"/><circle cx="25" cy="12" r="3" fill="#ffbb56"/><circle cx="36" cy="12" r="3" fill="#4bd0a0"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17 35l7 6l-7 6m13 0h8" stroke="#203688" stroke-width="3.5"/>
+  <path d="M49 42h61M17 65h29m10 0h28" stroke="#9cacf3" stroke-width="5"/>
+  <circle cx="124" cy="62" r="13" fill="#157b67"/>
+  <path d="M118 62l4 4l8 -9" stroke="white" stroke-width="3"/>
+ </g>
+</g>
+</svg>
